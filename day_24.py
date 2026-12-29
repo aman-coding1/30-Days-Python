@@ -61,3 +61,14 @@ print(x == 5.0 and x < 10)
 # year_final = year_now - year
 
 # print(f"You are {year_final} years, {mon_final} months and {day_final} days old")
+
+# Output:
+# True
+#
+# Explanation:
+# x is 5. The first condition, x == 5.0, is True because 5 and 5.0
+# are numerically equal. The second condition, x < 10, is also True.
+# The and operator returns True only when both conditions are True.
+#
+# Note: The other examples later in this file are commented out,
+# so they do not run.

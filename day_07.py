@@ -25,3 +25,11 @@ print(b)
 # except KeyboardInterrupt:
 #     total_time = time.time() - start_time
 #     print(f"\nStopwatch stopped.\nTotal Time: {format_time(total_time)}")
+
+# Output:
+# [1, 2, 3]
+#
+# Explanation:
+# a[:] creates a shallow copy of the list. b is a separate list, so
+# appending 4 to a does not change b. The stopwatch example below is
+# commented out, so it does not run.
